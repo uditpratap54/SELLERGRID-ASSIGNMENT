@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SellerGrid Review Intelligence Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">SG</div>
+        <div class="brand-copy">
+          <strong>SellerGrid</strong><br />
+          <small>Review Intelligence Suite</small>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#" class="active"><strong>Overview</strong><span>Live</span></a>
+        <a href="#"><strong>Review Feed</strong><span>1.2k new</span></a>
+        <a href="#"><strong>Issue Radar</strong><span>23 hot</span></a>
+        <a href="#"><strong>Platform Health</strong><span>6 channels</span></a>
+        <a href="#"><strong>Team Actions</strong><span>12 pending</span></a>
+      </nav>
+
+      <div>
+        <small>What this UI solves</small>
+        <p class="mini-note">A brand owner should instantly know where reviews are coming from, what is going wrong, and which issues deserve action first.</p>
+      </div>
+
+      <div class="sidebar-card">
+        <small>Assistant Insight</small>
+        <h3 style="margin: 8px 0 10px;">Shipping complaints are rising faster than product complaints this week.</h3>
+        <p class="mini-note">Best next step: trigger ops review for delayed deliveries before ratings drop further on Amazon and Flipkart.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="topbar">
+        <div>
+          <h1>Multi-platform review intelligence for modern ecommerce brands</h1>
+          <p>Wireframe concept for SellerGrid: one place to collect reviews from marketplaces, detect patterns, prioritize problems, and help teams respond before issues affect ratings or sales.</p>
+        </div>
+        <div class="top-actions">
+          <div class="pill">Last 30 days</div>
+          <div class="pill">6 platforms</div>
+          <button class="btn-secondary" id="toggleMode">Highlight priorities</button>
+          <button class="btn-primary">Export summary</button>
+        </div>
+      </section>
+
+      <section class="grid hero-grid">
+        <article class="card hero">
+          <div class="eyebrow">AI summary updated 2 mins ago</div>
+          <h2>Your reviews are no longer noise. They are an operating signal.</h2>
+          <p>Instead of forcing a founder to read thousands of reviews manually, the dashboard turns messy feedback into trend lines, top complaints, urgent escalations, and platform-wise health metrics.</p>
+          <div class="hero-metrics">
+            <div class="metric">
+              <div class="metric-label">Reviews processed</div>
+              <div class="metric-value">18,420</div>
+              <div class="metric-change">+14.8% vs last month</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Urgent issues flagged</div>
+              <div class="metric-value">23</div>
+              <div class="metric-change" style="color: var(--warn);">Needs attention in 24 hrs</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Avg. rating trend</div>
+              <div class="metric-value">4.2</div>
+              <div class="metric-change">Recovered from 4.0 last week</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="section-head">
+            <div>
+              <h3>Priority issues right now</h3>
+              <p>What needs action before it snowballs</p>
+            </div>
+            <span class="tag warn">Today</span>
+          </div>
+          <div class="priority-list">
+            <div class="priority-item">
+              <div class="priority-head">
+                <strong>Late delivery spike</strong>
+                <span class="tag danger">Critical</span>
+              </div>
+              <p>34% of negative reviews from Amazon this week mention delayed delivery in metro cities.</p>
+            </div>
+            <div class="priority-item">
+              <div class="priority-head">
+                <strong>Packaging damage in transit</strong>
+                <span class="tag warn">High</span>
+              </div>
+              <p>Most common in electronics category, especially on Flipkart and Myntra.</p>
+            </div>
+            <div class="priority-item">
+              <div class="priority-head">
+                <strong>Repeat complaint: size mismatch</strong>
+                <span class="tag warn">High</span>
+              </div>
+              <p>Fashion SKUs show growing friction between listing promise and delivered fit.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid stats-grid">
+        <article class="card stat-card">
+          <div class="stat-top">
+            <span>Total monthly mentions</span>
+            <span class="tag good">Healthy volume</span>
+          </div>
+          <div class="stat-value">42.6k</div>
+          <div class="muted">Across reviews, Q&A comments, app feedback, and support references.</div>
+        </article>
+
+        <article class="card stat-card">
+          <div class="stat-top">
+            <span>Positive sentiment</span>
+            <span class="tag good">+6.2%</span>
+          </div>
+          <div class="stat-value">68%</div>
+          <div class="muted">Strong appreciation for product quality and ease of use.</div>
+        </article>
+
+        <article class="card stat-card">
+          <div class="stat-top">
+            <span>Negative sentiment</span>
+            <span class="tag danger">Watch closely</span>
+          </div>
+          <div class="stat-value">19%</div>
+          <div class="muted">Most of the drop is driven by delivery, returns, and damaged packaging.</div>
+        </article>
+
+        <article class="card stat-card">
+          <div class="stat-top">
+            <span>Avg. response SLA</span>
+            <span class="tag warn">8h 40m</span>
+          </div>
+          <div class="stat-value">82%</div>
+          <div class="muted">Responses sent within target window for public reviews needing follow-up.</div>
+        </article>
+      </section>
+
+      <section class="grid insights-grid">
+        <article class="card">
+          <div class="section-head">
+            <div>
+              <h3>Review trend and rating movement</h3>
+              <p>How volume and ratings are moving together over time</p>
+            </div>
+            <div class="legend">
+              <span style="color:#0f766e;">●<strong>Review volume</strong></span>
+              <span style="color:#f59e0b;">●<strong>Average rating</strong></span>
+            </div>
+          </div>
+          <div class="chart">
+            <div class="chart-grid">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <svg viewBox="0 0 700 250" aria-label="Review trend chart">
+              <polyline fill="none" stroke="#0f766e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"
+                points="20,170 110,145 200,120 290,130 380,95 470,90 560,75 650,60"/>
+              <polyline fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"
+                points="20,135 110,125 200,118 290,128 380,105 470,100 560,88 650,78"/>
+              <g fill="#0f766e">
+                <circle cx="20" cy="170" r="6"/><circle cx="110" cy="145" r="6"/><circle cx="200" cy="120" r="6"/><circle cx="290" cy="130" r="6"/>
+                <circle cx="380" cy="95" r="6"/><circle cx="470" cy="90" r="6"/><circle cx="560" cy="75" r="6"/><circle cx="650" cy="60" r="6"/>
+              </g>
+              <g fill="#f59e0b">
+                <circle cx="20" cy="135" r="6"/><circle cx="110" cy="125" r="6"/><circle cx="200" cy="118" r="6"/><circle cx="290" cy="128" r="6"/>
+                <circle cx="380" cy="105" r="6"/><circle cx="470" cy="100" r="6"/><circle cx="560" cy="88" r="6"/><circle cx="650" cy="78" r="6"/>
+              </g>
+              <g fill="#7c6342" font-size="13">
+                <text x="15" y="232">Week 1</text>
+                <text x="105" y="232">Week 2</text>
+                <text x="195" y="232">Week 3</text>
+                <text x="285" y="232">Week 4</text>
+                <text x="375" y="232">Week 5</text>
+                <text x="465" y="232">Week 6</text>
+                <text x="555" y="232">Week 7</text>
+                <text x="645" y="232">Week 8</text>
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="section-head">
+            <div>
+              <h3>Sentiment by theme</h3>
+              <p>Where customers are happiest or frustrated</p>
+            </div>
+          </div>
+          <div class="sentiment-bars">
+            <div class="bar-row">
+              <div class="bar-label"><span>Product quality</span><strong>82% positive</strong></div>
+              <div class="bar-track"><div class="bar-fill" style="width:82%; background:linear-gradient(90deg, #166534, #22c55e);"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label"><span>Delivery experience</span><strong>41% positive</strong></div>
+              <div class="bar-track"><div class="bar-fill" style="width:41%; background:linear-gradient(90deg, #c2410c, #fb923c);"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label"><span>Packaging</span><strong>54% positive</strong></div>
+              <div class="bar-track"><div class="bar-fill" style="width:54%; background:linear-gradient(90deg, #b45309, #f59e0b);"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label"><span>Customer support</span><strong>76% positive</strong></div>
+              <div class="bar-track"><div class="bar-fill" style="width:76%; background:linear-gradient(90deg, #0f766e, #2dd4bf);"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label"><span>Returns process</span><strong>49% positive</strong></div>
+              <div class="bar-track"><div class="bar-fill" style="width:49%; background:linear-gradient(90deg, #9a3412, #f97316);"></div></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid detail-grid">
+        <article class="card">
+          <div class="section-head">
+            <div>
+              <h3>Platform performance</h3>
+              <p>Channel-wise health snapshot</p>
+            </div>
+            <span class="tag good">Live sync</span>
+          </div>
+          <div class="platform-row">
+            <div class="platform">
+              <div><strong>Amazon</strong><small>8,240 reviews</small></div>
+              <div class="track"><div class="fill" style="width:84%;"></div></div>
+              <strong>4.4</strong>
+            </div>
+            <div class="platform">
+              <div><strong>Flipkart</strong><small>5,930 reviews</small></div>
+              <div class="track"><div class="fill" style="width:72%; background:linear-gradient(90deg, #d97706, #f59e0b);"></div></div>
+              <strong>3.9</strong>
+            </div>
+            <div class="platform">
+              <div><strong>Myntra</strong><small>1,860 reviews</small></div>
+              <div class="track"><div class="fill" style="width:78%; background:linear-gradient(90deg, #0f766e, #14b8a6);"></div></div>
+              <strong>4.1</strong>
+            </div>
+            <div class="platform">
+              <div><strong>Nykaa</strong><small>1,320 reviews</small></div>
+              <div class="track"><div class="fill" style="width:86%; background:linear-gradient(90deg, #166534, #22c55e);"></div></div>
+              <strong>4.5</strong>
+            </div>
+            <div class="platform">
+              <div><strong>Play Store</strong><small>710 reviews</small></div>
+              <div class="track"><div class="fill" style="width:68%; background:linear-gradient(90deg, #c2410c, #fb923c);"></div></div>
+              <strong>3.8</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="section-head">
+            <div>
+              <h3>Action center</h3>
+              <p>What the team should do next</p>
+            </div>
+            <span class="tag warn">12 pending</span>
+          </div>
+          <div class="task-list">
+            <div class="task-item">
+              <div class="task-head">
+                <strong>Escalate logistics partner</strong>
+                <span class="tag danger">Owner: Ops</span>
+              </div>
+              <p>Resolve delivery delay cluster across top 12 metro pin codes within the next 24 hours.</p>
+            </div>
+            <div class="task-item">
+              <div class="task-head">
+                <strong>Update size guide on fashion listings</strong>
+                <span class="tag warn">Owner: Catalog</span>
+              </div>
+              <p>Reduce mismatch complaints by fixing product detail page copy and visuals.</p>
+            </div>
+            <div class="task-item">
+              <div class="task-head">
+                <strong>Reply to low-rating public reviews</strong>
+                <span class="tag good">Owner: CX</span>
+              </div>
+              <p>146 reviews are eligible for AI-assisted response suggestions and manual approval.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid detail-grid" style="margin-top: 18px;">
+        <article class="card">
+          <div class="section-head">
+            <div>
+              <h3>Recent critical reviews</h3>
+              <p>Examples that explain the trends</p>
+            </div>
+            <span class="tag danger">Needs response</span>
+          </div>
+          <div class="issue-list">
+            <div class="review-item">
+              <div class="review-header">
+                <div>
+                  <strong>Amazon • 2-star • Wireless Earbuds</strong>
+                  <p style="margin-top:6px;">"Sound quality is good, but the box arrived damaged and delivery was two days late."</p>
+                </div>
+                <span class="tag warn">Packaging + Delivery</span>
+              </div>
+            </div>
+            <div class="review-item">
+              <div class="review-header">
+                <div>
+                  <strong>Flipkart • 1-star • Running Shoes</strong>
+                  <p style="margin-top:6px;">"Size was not as shown in the listing. Return pickup also took too long."</p>
+                </div>
+                <span class="tag danger">Sizing issue</span>
+              </div>
+            </div>
+            <div class="review-item">
+              <div class="review-header">
+                <div>
+                  <strong>Play Store • 2-star • Brand App</strong>
+                  <p style="margin-top:6px;">"App works fine but tracking updates are inaccurate, so I had no idea where my order was."</p>
+                </div>
+                <span class="tag warn">Tracking gap</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="section-head">
+            <div>
+              <h3>Top complaint clusters</h3>
+              <p>Themes automatically grouped from thousands of reviews</p>
+            </div>
+            <span class="tag good">AI grouped</span>
+          </div>
+          <div class="channel-list">
+            <div class="channel-item">
+              <div class="channel-head">
+                <strong>Delayed delivery</strong>
+                <span>1,284 mentions</span>
+              </div>
+              <p>Concentrated in metro zones and weekend order peaks. Biggest risk to rating recovery.</p>
+            </div>
+            <div class="channel-item">
+              <div class="channel-head">
+                <strong>Damaged packaging</strong>
+                <span>816 mentions</span>
+              </div>
+              <p>Often appears together with courier handling complaints and replacement requests.</p>
+            </div>
+            <div class="channel-item">
+              <div class="channel-head">
+                <strong>Wrong sizing / fit</strong>
+                <span>744 mentions</span>
+              </div>
+              <p>Needs catalog correction and richer product images to reduce expectation mismatch.</p>
+            </div>
+            <div class="channel-item">
+              <div class="channel-head">
+                <strong>Slow return pickup</strong>
+                <span>531 mentions</span>
+              </div>
+              <p>Strong correlation with repeat negative sentiment from high-value customers.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div class="footer-note">
+        Concept wireframe for assignment submission. Designed to feel like a practical SellerGrid product dashboard rather than a generic admin panel.
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
